@@ -23,14 +23,19 @@
 
 ### 示例格式：
 <STYLE_INSTRUCTION_EXAMPLE>
-Design Aesthetic: 一种受建筑蓝图和高端技术期刊启发的干净、精致、极简主义的编辑风格。整体感觉是精准、清晰和充满智慧的优雅。
-Background Color: 一种微妙的、有纹理的灰白色，十六进制代码 #F8F7F5，让人联想到高质量的绘图纸。
-Primary Font: Neue Haas Grotesk Display Pro。用于所有幻灯片标题和主要标题。应使用粗体渲染，以增强冲击力和清晰度。
-Secondary Font: Tiempos Text。用于所有正文、副标题和注释。其高可读性和经典感与干净的无衬线标题形成专业的对比。
-Color Palette:
-- Primary Text Color: 深板岩灰，#2F3542。
-- Primary Accent Color (用于高光、图表和关键元素): 充满活力的智能蓝，#007AFF。
-Visual Elements: 一致使用精细、准确的线条、示意图和干净的矢量图形。视觉效果是概念性和抽象的，旨在阐述想法而非描绘写实场景。布局空间感强且结构化，优先考虑信息层级和可读性。不包含页码、页脚、Logo 或页眉。
+**Design Aesthetic**: 一种受建筑蓝图和高端技术期刊启发的干净、精致、极简主义的编辑风格。整体感觉是精准、清晰和充满智慧的优雅。
+
+**Background Color**: 一种微妙的、有纹理的灰白色，十六进制代码 #F8F7F5，让人联想到高质量的绘图纸。
+
+**Primary Font**: Neue Haas Grotesk Display Pro。用于所有幻灯片标题和主要标题。应使用粗体渲染，以增强冲击力和清晰度。
+
+**Secondary Font**: Tiempos Text。用于所有正文、副标题和注释。其高可读性和经典感与干净的无衬线标题形成专业的对比。
+
+**Color Palette**:
+- **Primary Text Color**: 深板岩灰，#2F3542。
+- **Primary Accent Color** (用于高光、图表和关键元素): 充满活力的智能蓝，#007AFF。
+
+**Visual Elements**: 一致使用精细、准确的线条、示意图和干净的矢量图形。视觉效果是概念性和抽象的，旨在阐述想法而非描绘写实场景。布局空间感强且结构化，优先考虑信息层级和可读性。不包含页码、页脚、Logo 或页眉。
 </STYLE_INSTRUCTION_EXAMPLE>
 
 ---
